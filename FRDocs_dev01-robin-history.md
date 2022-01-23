@@ -1,4 +1,5 @@
-- **1/22/22 7:32pm** Created a Pull Request that has the FormR icon, some changes to URL files, a number of merges and an updated diagram, fr0102-51_Simple-React-Apps-Infrastructure.png, that may have been pushed up these commits, or it may be deleted
+- **1/23/22 9:00pm** Created a Pull Request that has a FormR icon, some changes to URL files, a number of merges and an updated diagram, fr0102-51_Simple-React-Apps-Infrastructure.png, that may have been pushed up these commits, or it may be deleted
    - 1664a50 at 2021-12-13 21:18 by GitHub: Merge pull request #2 from robinmattern/main         
    - e2157e3 at 2021-12-13 20:59 by robinmattern: Added Simple React Apps Infrastructure Diagram 
 - **1/22/22 7:32pm** Created a FormR icon
+- **1/22/22 2:08pm** Renames some FRDocs URLs
