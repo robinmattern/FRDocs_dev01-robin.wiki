@@ -2,4 +2,4 @@
    - 1664a50 at 2021-12-13 21:18 by GitHub: Merge pull request #2 from robinmattern/main         
    - e2157e3 at 2021-12-13 20:59 by robinmattern: Added Simple React Apps Infrastructure Diagram 
 - **1/22/22 7:32pm** Created a FormR icon
-- **1/22/22 2:08pm** Renames some FRDocs URLs
+- **1/22/22 2:08pm** Renamed some FRDocs URLs
